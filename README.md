@@ -101,7 +101,7 @@ Here are four test cases showing the project running with different K-pop releas
 
 ## Demo
 
-- **Video Walkthrough:** [Link to video demo]
+- **Video Walkthrough:** [Watch the K-Quant demo on YouTube](https://youtu.be/-wLici0Nt6w)
 
 ## Author
 
